@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables (secrets)
+.env
+
+# Logs
+*.log
+
+# Data & models (large files)
+data/
+models/
+
+# Jupyter notebooks
+*.ipynb
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+
+# Optional: temp files
+*.tmp
+*.bak
+
+fixed_eval_cell.py

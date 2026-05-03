@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+faiss-cpu
+rank-bm25
+sentence-transformers
+scikit-learn
+pypdf
+pandas
+numpy
+groq
+python-dotenv
+python-multipart
